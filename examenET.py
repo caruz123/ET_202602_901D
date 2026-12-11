@@ -43,5 +43,69 @@ def leer_opcion():
         except ValueError:
             pass
         print('error al ingresar el digito')
+
+
+#validar campos de la tabla 
+def validar_codigo():
+    while True: 
+        codigo=input('ingrese codigo de album: ').strip()
+        if codigo !="":
+            break
+def validar_titulo():
+    while True:
+        tiutlo=input('ingrese codigo de album: ').strip()
+        if tiutlo !="":
+            break
+def validar_artista():
+    while True:
+        tiutlo=input('ingrese codigo de album: ').strip()
+        if tiutlo !="":
+            break
+def validar_genero():
+    while True:
+        genero=input('ingrese codigo de album: ').strip()
+        if genero !="":
+            break
+def validar_año_lanzamiento():
+    while True:
+        año=int(input('ingrese año de lanzamiento: '))
+        if año>0:
+            break
+        else:
+            print('tiene que ingresar un numero entero mayor a cero ')
+def validar_sello_discografico():
+    while True:
+        sello=input('ingrese codigo de album: ').strip()
+        if sello !="":
+            break 
+def es_nacional(valor ):
+    return valor == "s" or valor == "n"
+def validar_precio():
+    while True:
+        precio=int(input('ingrese el precio: '))
+        if precio>0:
+            break
+        else:
+            print('tiene que ingresar un numero entero mayor a cero ')
+def validar_copias():
+    while True:
+        precio=int(input('ingrese cantidad de copias: '))
+        if precio>=0:
+            break
+        else:
+            print('tiene que ingresar un numero entero o igual a cero ')
+
+#aqui comienzan las opciones de menu de 1 a la 6 
+def copias_genero(albumes, catalogo, genero):
+    genero=input('ingrese nombre de genero musical: ')
+
+def buscar_codigo(albumes, catalogo):
+    genero=input('ingrese nombre de genero musical: ')
+    for catalogo in albumes:
+        if catalogo == genero:
+            return True
+    return False
+
 menu()
 leer_opcion()
+buscar_codigo()
