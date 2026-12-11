@@ -51,21 +51,29 @@ def validar_codigo():
         codigo=input('ingrese codigo de album: ').strip()
         if codigo !="":
             break
+        else:
+            return False
 def validar_titulo():
     while True:
         tiutlo=input('ingrese codigo de album: ').strip()
         if tiutlo !="":
             break
+        else:
+            return False
 def validar_artista():
     while True:
         tiutlo=input('ingrese codigo de album: ').strip()
         if tiutlo !="":
             break
+        else:
+            return False
 def validar_genero():
     while True:
         genero=input('ingrese codigo de album: ').strip()
         if genero !="":
             break
+        else:
+            return False
 def validar_año_lanzamiento():
     while True:
         año=int(input('ingrese año de lanzamiento: '))
@@ -94,10 +102,15 @@ def validar_copias():
             break
         else:
             print('tiene que ingresar un numero entero o igual a cero ')
+            return False
 
 #aqui comienzan las opciones de menu de 1 a la 6 
-def copias_genero(albumes, catalogo, genero):
-    genero=input('ingrese nombre de genero musical: ')
+def copias_genero(albumes, catalogo):
+    total=0
+    for catalogo in albumes:
+        if albumes[catalogo][0].lower():
+            print("total de generos:",total)
+
 
 def buscar_codigo(albumes, catalogo):
     genero=input('ingrese nombre de genero musical: ')
@@ -106,6 +119,26 @@ def buscar_codigo(albumes, catalogo):
             return True
     return False
 
-menu()
-leer_opcion()
-buscar_codigo()
+while True:
+    menu()
+    opc=leer_opcion()
+    try:
+        if opc ==1:
+            print('copias de genero: ')
+            copias_genero(albumes, catalogo)
+        elif opc== 6:
+            print('programa finalizado')
+            break   
+    except ValueError:
+        print('error al ingresar datos')
+
+
+
+
+
+
+
+
+
+#para recorrer es for ............ items  
+# key,value
